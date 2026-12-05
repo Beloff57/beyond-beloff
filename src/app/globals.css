@@ -1,0 +1,92 @@
+
+:root {
+  /* Brand colors */
+  --color-background: #03070d;
+  --color-background-deep: #02050b;
+  --color-text: #f3f7fc;
+  --color-muted: #a5b4c3;
+  --color-subtle: #8299ae;
+
+  /* Accent colors */
+  --color-accent: #83bff0;
+  --color-accent-bright: #a8d7fb;
+  --color-accent-glow: rgba(117, 196, 255, 0.24);
+
+  /* Typography */
+  --font-body: var(--font-geist-sans), Arial, Helvetica, sans-serif;
+  --font-mono: var(--font-geist-mono), monospace;
+
+  /* Interface */
+  --border-subtle: rgba(180, 211, 240, 0.11);
+  --border-accent: rgba(159, 205, 241, 0.58);
+  --focus-ring: #a8d7fb;
+
+  /* Layout */
+  --page-gutter: clamp(24px, 6vw, 100px);
+  --content-gutter: clamp(24px, 7vw, 120px);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  min-height: 100%;
+  background: var(--color-background);
+  color-scheme: dark;
+}
+
+body {
+  min-height: 100vh;
+  min-height: 100svh;
+  margin: 0;
+
+  background: var(--color-background);
+  color: var(--color-text);
+
+  font-family: var(--font-body);
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.5;
+
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  text-rendering: optimizeLegibility;
+  font-optical-sizing: auto;
+  font-synthesis: none;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button {
+  color: inherit;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+:focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 4px;
+}
+
+::selection {
+  color: #ffffff;
+  background: #25618e;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
